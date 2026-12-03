@@ -7,8 +7,7 @@
 
 <p align="center">Write executable business processes as text, compile them to BPMN 2.0 XML, and read existing BPMN files back as text.</p>
 
-BPMNscript is a text language for executable BPMN 2.0 processes.
-This is a complete process:
+BPMNscript is a text language for executable BPMN 2.0 processes, and this is a complete one:
 
 ```bpmnscript
 process invoice-approval {
@@ -27,26 +26,29 @@ process invoice-approval {
 }
 ```
 
-Compiled, it becomes a BPMN file that a graphical modeler opens and the [Operaton](https://operaton.org/) engine deploys.
-The diagram layout is generated, so there are no lines to route and nothing to redo after a change.
+It compiles to BPMN that the [Operaton](https://operaton.org/) engine deploys, with the layout generated:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BPMNscript/bpmnscript/main/docs/images/invoice-approval-dark.svg">
+  <img alt="BPMN diagram compiled from the example: a start event, the user task Review Invoice, an exclusive split where amount > 1000 leads to the user task Senior Approval and the default flow to the service task Auto Approve, a join, and an end event" src="https://raw.githubusercontent.com/BPMNscript/bpmnscript/main/docs/images/invoice-approval-light.svg">
+</picture>
 
 ## Measured on real-world models
 
-The round trip imports a BPMN model as text, compiles the text back to XML, deploys both versions to Operaton, and compares the two models.
-Of 5,946 distinct executable models mined from GitHub, 5,630 (94.7 %) come back equivalent to the original up to a documented set of tolerances, and their import drops nothing the engine reads.
-The [corpus report](https://github.com/BPMNscript/validation/blob/main/results/corpus/report.md) has the full breakdown.
+Of 5,946 distinct executable models mined from GitHub, 5,630 (94.7 %) come back from the round trip equivalent to the original up to a documented set of tolerances, and their import drops nothing the engine reads.
+That is a model comparison: Operaton deploys the original and the rebuild and never runs them ([corpus report](https://github.com/BPMNscript/validation/blob/main/results/corpus/report.md)).
 
 ## Repositories
 
-- [`bpmnscript`](https://github.com/BPMNscript/bpmnscript) holds the language, the `bpmns` compiler and the VS Code extension.
-- [`validation`](https://github.com/BPMNscript/validation) is the evaluation harness, with the method and every measured result.
+- [`bpmnscript`](https://github.com/BPMNscript/bpmnscript): the language, the `bpmns` compiler and the VS Code extension.
+- [`validation`](https://github.com/BPMNscript/validation): the evaluation harness, its method and every measured result.
 
-Install the VS Code extension from `vscode-bpmnscript-0.3.0.vsix` in the [v0.3.0 release](https://github.com/BPMNscript/bpmnscript/releases/tag/v0.3.0), or build the compiler from source as the [bpmnscript README](https://github.com/BPMNscript/bpmnscript#readme) describes.
+Install the extension from the [v0.3.0 release](https://github.com/BPMNscript/bpmnscript/releases/tag/v0.3.0), or build the compiler as the [bpmnscript README](https://github.com/BPMNscript/bpmnscript#readme) describes.
 
 ## Get involved
 
-Questions and ideas are welcome in [Discussions](https://github.com/BPMNscript/bpmnscript/discussions).
-The [contributing guide](https://github.com/BPMNscript/.github/blob/main/CONTRIBUTING.md) covers bug reports, feature requests and pull requests, and everyone taking part follows the [Code of Conduct](https://github.com/BPMNscript/.github/blob/main/CODE_OF_CONDUCT.md).
+Questions and ideas go to [Discussions](https://github.com/BPMNscript/bpmnscript/discussions).
+Bugs and pull requests follow the [contributing guide](https://github.com/BPMNscript/.github/blob/main/CONTRIBUTING.md) and the [Code of Conduct](https://github.com/BPMNscript/.github/blob/main/CODE_OF_CONDUCT.md).
 All repositories are licensed under the Apache License 2.0.
 
 ## Origin
