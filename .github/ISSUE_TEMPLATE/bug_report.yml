@@ -60,7 +60,7 @@ body:
       description: Which version of BPMNscript are you using?
       placeholder: e.g. 0.3.0
     validations:
-      required: true
+      required: false
   - type: dropdown
     id: os
     attributes:
