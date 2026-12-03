@@ -1,12 +1,52 @@
-## Hi there 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BPMNscript/.github/main/assets/logo-lockup-on-dark.svg">
+    <img alt="BPMNscript" src="https://raw.githubusercontent.com/BPMNscript/.github/main/assets/logo-lockup-on-light.svg" height="64">
+  </picture>
+</p>
 
-<!--
+<p align="center">A text language for executable BPMN 2.0 processes.</p>
 
-**Here are some ideas to get you started:**
+BPMNscript compiles a script to BPMN 2.0 XML and reads existing BPMN files back as text.
+This is a complete process:
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+```bpmnscript
+process invoice-approval {
+  start ReviewStart {
+    form {
+      amount: number "Invoice amount"
+    }
+  }
+  user ReviewInvoice(assignee: "demo")
+  if (amount > 1000) {
+    user SeniorApproval(assignee: "manager")
+  } else {
+    service AutoApprove(class: "com.example.invoice.AutoApproveDelegate")
+  }
+  end Done
+}
+```
+
+Compiled, it becomes a BPMN file with a generated diagram, which a graphical modeler opens and the [Operaton](https://operaton.org/) engine deploys.
+Steps run top to bottom, so there are no lines to route and no layout to redo after a change.
+
+### Measured on real-world models
+
+The round trip imports a BPMN model as text, compiles the text back to XML, and deploys both versions to Operaton.
+Of 5,946 distinct executable models mined from GitHub, 5,630 (94.7 %) pass: an ordinary run of the rebuild takes the same steps as the original, and nothing the engine reads is lost.
+The [corpus report](https://github.com/BPMNscript/validation/blob/main/results/corpus/report.md) has the full breakdown.
+
+### Repositories
+
+- [`bpmnscript`](https://github.com/BPMNscript/bpmnscript) holds the language, the `bpmns` compiler and the VS Code extension.
+- [`validation`](https://github.com/BPMNscript/validation) is the evaluation harness, with the method and every measured result.
+
+Install the VS Code extension from `vscode-bpmnscript-0.3.0.vsix` in the [v0.3.0 release](https://github.com/BPMNscript/bpmnscript/releases/tag/v0.3.0), or build the compiler from source as the [bpmnscript README](https://github.com/BPMNscript/bpmnscript#readme) describes.
+
+### Get involved
+
+Questions and ideas are welcome in [Discussions](https://github.com/BPMNscript/bpmnscript/discussions).
+The [contributing guide](https://github.com/BPMNscript/.github/blob/main/CONTRIBUTING.md) covers bug reports, feature requests and pull requests, and everyone taking part follows the [Code of Conduct](https://github.com/BPMNscript/.github/blob/main/CODE_OF_CONDUCT.md).
+All repositories are licensed under the Apache License 2.0.
+
+BPMNscript started as the bachelor thesis "A Domain-Specific Language for Business Process Model and Notation" at the University of Hamburg, supervised by Dr. Oliver Kopp.
