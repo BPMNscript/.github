@@ -32,8 +32,8 @@ The diagram layout is generated, so there are no lines to route and nothing to r
 
 ### Measured on real-world models
 
-The round trip imports a BPMN model as text, compiles the text back to XML, and deploys both versions to Operaton.
-Of 5,946 distinct executable models mined from GitHub, 5,630 (94.7 %) pass: an ordinary run of the rebuild takes the same steps as the original, and nothing the engine reads is lost.
+The round trip imports a BPMN model as text, compiles the text back to XML, deploys both versions to Operaton, and compares the two models.
+Of 5,946 distinct executable models mined from GitHub, 5,630 (94.7 %) come back equivalent to the original up to a documented set of tolerances, and their import drops nothing the engine reads.
 The [corpus report](https://github.com/BPMNscript/validation/blob/main/results/corpus/report.md) has the full breakdown.
 
 ### Repositories
