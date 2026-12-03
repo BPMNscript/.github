@@ -15,7 +15,8 @@ This repository holds what every repository of the [BPMNscript organization](htt
 
 ## Logo
 
-The files in `assets/` are the only copies of the logo, and the READMEs of all repositories embed them from here.
+The files in `assets/` are the source of the logo.
+The READMEs of all repositories embed them from here, and the VS Code extension icons and the browser editor's `brand.ts` are derived from them.
 The mark is monochrome, so the mark and the lockup each come in a version for light and for dark backgrounds.
 The wordmark in the lockups is outlined as paths, because an SVG embedded as an image on github.com cannot load fonts.
 

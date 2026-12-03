@@ -27,8 +27,8 @@ process invoice-approval {
 }
 ```
 
-Compiled, it becomes a BPMN file with a generated diagram, which a graphical modeler opens and the [Operaton](https://operaton.org/) engine deploys.
-Steps run top to bottom, so there are no lines to route and no layout to redo after a change.
+Compiled, it becomes a BPMN file that a graphical modeler opens and the [Operaton](https://operaton.org/) engine deploys.
+The diagram layout is generated, so there are no lines to route and nothing to redo after a change.
 
 ### Measured on real-world models
 
