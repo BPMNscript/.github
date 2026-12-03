@@ -1,6 +1,7 @@
 # Contributing to BPMNscript
 
-BPMNscript is a text language for BPMN 2.0 process models, with a compiler, a VS Code extension, and a browser editor.
+BPMNscript lets you write executable business processes as text, compile them to BPMN 2.0 XML, and read existing BPMN files back as text.
+It comes with a compiler, a VS Code extension, and a browser editor.
 This page applies to every repository in the [BPMNscript organization](https://github.com/BPMNscript) that has no contributing guide of its own.
 
 ## Ask a question
@@ -29,8 +30,8 @@ Setting up a working copy is described per repository: in [`CONTRIBUTING.md`](ht
 
 ## License
 
-Contributions are licensed under the [Apache License 2.0](LICENSE), the license of the project.
+Contributions are licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0), the license in each repository's own `LICENSE` file.
 
 ## Code of conduct
 
-Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+Everyone taking part follows the [Code of Conduct](https://github.com/BPMNscript/.github/blob/main/CODE_OF_CONDUCT.md).
