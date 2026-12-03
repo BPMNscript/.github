@@ -16,7 +16,7 @@ body:
       options:
         - CLI
         - VS Code extension
-        - Browser editor
+        - Editor core (@bpmn-script/editor)
         - Language and validator
         - Evaluation harness
         - Other

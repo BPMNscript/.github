@@ -1,7 +1,7 @@
 # Contributing to BPMNscript
 
 BPMNscript lets you write executable business processes as text, compile them to BPMN 2.0 XML, and read existing BPMN files back as text.
-It comes with a compiler, a VS Code extension, and a browser editor.
+It comes with a compiler and a VS Code extension.
 This page applies to every repository in the [BPMNscript organization](https://github.com/BPMNscript) that has no contributing guide of its own.
 
 ## Ask a question
