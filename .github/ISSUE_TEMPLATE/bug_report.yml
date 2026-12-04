@@ -18,7 +18,7 @@ body:
         - VS Code extension
         - Editor core (@bpmn-script/editor)
         - Language and validator
-        - Evaluation harness
+        - Compatibility tests (validation)
         - Other
     validations:
       required: true

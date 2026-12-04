@@ -18,3 +18,4 @@ Closes #
 - [ ] I added or updated tests where needed
 - [ ] All checks the repository's CONTRIBUTING or README lists pass
 - [ ] I updated the documentation where needed
+- [ ] If AI wrote a meaningful part, it is mentioned here, and I have read, tested and can explain every line

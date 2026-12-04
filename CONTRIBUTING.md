@@ -20,6 +20,14 @@ Use the [feature request template](https://github.com/BPMNscript/bpmnscript/issu
 Fill in the pull request template, and add an ADR in `bpmnscript` when the change makes an architectural decision.
 Setting up a working copy is described in [`CONTRIBUTING.md`](https://github.com/BPMNscript/bpmnscript/blob/main/CONTRIBUTING.md) for `bpmnscript` and in the [`README.md`](https://github.com/BPMNscript/validation/blob/main/README.md) for `validation`.
 
+## AI policy
+
+Using AI tools to write code is fine, but you are responsible for the result.
+You have to understand every change, have tested it and be able to explain and discuss it.
+Mention in the pull request if a meaningful part was generated.
+AI-generated issues, pull request descriptions and comments are strictly forbidden and will be closed without discussion.
+If writing it yourself isn't worth your time, reading it isn't worth mine.
+
 ## License and conduct
 
 Contributions are licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0), the license in each repository's own `LICENSE` file.
