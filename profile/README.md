@@ -40,8 +40,10 @@ That is a model comparison: Operaton deploys the original and the rebuild and ne
 
 ## Repositories
 
-- [`bpmnscript`](https://github.com/BPMNscript/bpmnscript): the language, the `bpmns` compiler and the VS Code extension.
-- [`validation`](https://github.com/BPMNscript/validation): compatibility tests against 8,421 existing BPMN models, with the method and the reports.
+| Repository                                             | What it is                                                   |
+| ------------------------------------------------------ | ------------------------------------------------------------ |
+| [bpmnscript](https://github.com/BPMNscript/bpmnscript) | The language, the `bpmns` compiler and the VS Code extension |
+| [validation](https://github.com/BPMNscript/validation) | Compatibility tests against 8,421 existing BPMN models       |
 
 Install the extension from the [v0.3.0 release](https://github.com/BPMNscript/bpmnscript/releases/tag/v0.3.0), or build the compiler as the [bpmnscript README](https://github.com/BPMNscript/bpmnscript#readme) describes.
 
